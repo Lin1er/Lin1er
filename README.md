@@ -27,9 +27,3 @@
 </p>
 
 Solana, EVM, Stellar, Celo, 0G, Sui.
-
-
-<p align="center">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=lin1er&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub streak"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lin1er&theme=tokyonight&hide_border=true&show_icons=true&count_private=true&include_all_commits=true&border_radius=10" alt="GitHub stats"/>
-</p>
