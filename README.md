@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="banner-light.svg"/>
-  <img width="100%" src="banner-dark.svg" alt="Ulinuha, backend and Web3 developer"/>
+  <img width="100%" src="banner-dark.svg" alt="Lin1er, backend and Web3 developer"/>
 </picture>
 
 I build backends and smart contracts, mostly for hackathon projects that end up live. IT student at Universitas Gadjah Mada and staff at [UGM Blockchain Club](https://linktr.ee/ugmbcc).
 
-[jameshub.fun](https://jameshub.fun) · [LinkedIn](https://www.linkedin.com/in/m-ulinuha-as-shiddiqy) · [Email](mailto:m.ulinasidiki@gmail.com)
+[jameshub.fun](https://jameshub.fun) · [LinkedIn](https://www.linkedin.com/in/ulinuha) · [Instagram](https://www.instagram.com/ulinuha.a_) · [Email](mailto:m.ulinasidiki@gmail.com)
 
 <!-- activity:start -->
 <table><tr>
