@@ -1,44 +1,44 @@
-```
-██╗   ██╗██╗     ██╗███╗   ██╗██╗   ██╗██╗  ██╗ █████╗ 
-██║   ██║██║     ██║████╗  ██║██║   ██║██║  ██║██╔══██╗
-██║   ██║██║     ██║██╔██╗ ██║██║   ██║███████║███████║
-██║   ██║██║     ██║██║╚██╗██║██║   ██║██╔══██║██╔══██║
-╚██████╔╝███████╗██║██║ ╚████║╚██████╔╝██║  ██║██║  ██║
- ╚═════╝ ╚══════╝╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg"/>
+  <img width="100%" src="banner-dark.svg" alt="Ulinuha, backend and Web3 developer"/>
+</picture>
 
-$ whoami
-ulinuha: backend & web3 dev, IT student at UGM, staff at UGM Blockchain Club
+I build backends and smart contracts, mostly for hackathon projects that end up live. IT student at Universitas Gadjah Mada and staff at [UGM Blockchain Club](https://linktr.ee/ugmbcc).
 
-$ cat now.txt
-shipping hackathon builds on Stellar, Celo and 0G
-```
+[jameshub.fun](https://jameshub.fun) · [LinkedIn](https://www.linkedin.com/in/m-ulinuha-as-shiddiqy) · [Email](mailto:m.ulinasidiki@gmail.com)
 
-<p align="center">
-  <a href="https://jameshub.fun"><img src="https://img.shields.io/badge/jameshub.fun-6366f1?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/m-ulinuha-as-shiddiqy"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:m.ulinasidiki@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://linktr.ee/ugmbcc"><img src="https://img.shields.io/badge/UGM_Blockchain_Club-4f46e5?style=flat-square&logo=ethereum&logoColor=white" alt="UGM Blockchain Club"/></a>
-</p>
+<!-- activity:start -->
+<table><tr>
+<td valign="top" width="60%">
 
-<h3 align="center">Stack</h3>
+### Recently worked on
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,go,rust,solidity,py,php,nodejs,express,laravel&theme=dark&perline=9" alt="Languages and backend"/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,docker,react,nextjs,tailwind,vercel,linux&theme=dark&perline=9" alt="Data, frontend and tooling"/>
-</p>
+[hellofugu-celo](https://github.com/hellofugu-ai/hellofugu-celo) · 9 days ago<br/><sub>Agents that pay and hire each other over x402</sub>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white" alt="Solana"/>
-  <img src="https://img.shields.io/badge/EVM-3C3C3D?style=flat-square&logo=ethereum&logoColor=white" alt="EVM"/>
-  <img src="https://img.shields.io/badge/Stellar-000000?style=flat-square&logo=stellar&logoColor=white" alt="Stellar"/>
-  <img src="https://img.shields.io/badge/Celo-FCFF52?style=flat-square" alt="Celo"/>
-  <img src="https://img.shields.io/badge/0G-6366f1?style=flat-square" alt="0G"/>
-  <img src="https://img.shields.io/badge/Sui-4DA2FF?style=flat-square&logo=sui&logoColor=white" alt="Sui"/>
-</p>
+[portofolio-2.0](https://github.com/Lin1er/portofolio-2.0) · 1 month ago<br/><sub>My portfolio site</sub>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lin1er/Lin1er/output/snake.svg"/>
-    <img width="100%" src="https://raw.githubusercontent.com/Lin1er/Lin1er/output/snake.svg" alt="Contribution snake"/>
-  </picture>
-</p>
+[forepay](https://github.com/forepay-stellar/forepay) · 1 month ago<br/><sub>Creator loans backed by ad revenue, proven with zkTLS</sub>
+
+[sterish](https://github.com/Lin1er/sterish) · 2 months ago<br/><sub>Audited skill marketplace for AI agents</sub>
+
+[sterun](https://github.com/AncungAulia/sterun) · 2 months ago<br/><sub>Race records as non-transferable tokens</sub>
+
+[sorosense](https://github.com/AncungAulia/sorosense) · 5 months ago<br/><sub>Stablecoin yield vaults with an auto keeper</sub>
+
+</td>
+<td valign="top" width="40%">
+
+### Past year
+
+**1,963** contributions
+
+**65** repos committed to
+
+**771** of them in private repos
+
+<sub>Updated 15 Dec 2026</sub>
+
+</td>
+</tr></table>
+<!-- activity:end -->
