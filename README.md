@@ -22,7 +22,7 @@
   <img src="https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white" alt="Solana"/>
   <img src="https://img.shields.io/badge/EVM-3C3C3D?style=flat-square&logo=ethereum&logoColor=white" alt="EVM"/>
   <img src="https://img.shields.io/badge/Stellar-000000?style=flat-square&logo=stellar&logoColor=white" alt="Stellar"/>
-  <img src="https://img.shields.io/badge/Celo-FCFF52?style=flat-square&logo=celo&logoColor=black" alt="Celo"/>
+  <img src="https://img.shields.io/badge/Celo-FCFF52?style=flat-square" alt="Celo"/>
   <img src="https://img.shields.io/badge/0G-6366f1?style=flat-square" alt="0G"/>
   <img src="https://img.shields.io/badge/Sui-4DA2FF?style=flat-square&logo=sui&logoColor=white" alt="Sui"/>
 </p>
