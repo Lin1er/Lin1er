@@ -33,9 +33,9 @@ I build backends and smart contracts, mostly for hackathon projects that end up 
 
 **1,963** contributions
 
-**65** repos committed to
+**20** repos committed to
 
-**771** of them in private repos
+**1,150** in private repos
 
 <sub>Updated 15 Dec 2026</sub>
 
