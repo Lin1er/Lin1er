@@ -1,4 +1,17 @@
-<p align="center"><img width="100%" src="banner.svg" alt="Ulinuha, backend and Web3 developer"/></p>
+```
+██╗   ██╗██╗     ██╗███╗   ██╗██╗   ██╗██╗  ██╗ █████╗ 
+██║   ██║██║     ██║████╗  ██║██║   ██║██║  ██║██╔══██╗
+██║   ██║██║     ██║██╔██╗ ██║██║   ██║███████║███████║
+██║   ██║██║     ██║██║╚██╗██║██║   ██║██╔══██║██╔══██║
+╚██████╔╝███████╗██║██║ ╚████║╚██████╔╝██║  ██║██║  ██║
+ ╚═════╝ ╚══════╝╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝
+
+$ whoami
+ulinuha: backend & web3 dev, IT student at UGM, staff at UGM Blockchain Club
+
+$ cat now.txt
+shipping hackathon builds on Stellar, Celo and 0G
+```
 
 <p align="center">
   <a href="https://jameshub.fun"><img src="https://img.shields.io/badge/jameshub.fun-6366f1?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
