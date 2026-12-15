@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg"/>
-  <img width="100%" src="banner-dark.svg" alt="Lin1er, backend and Web3 developer"/>
+  <source media="(prefers-color-scheme: dark)" srcset="lin1er-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="lin1er-light.svg"/>
+  <img width="100%" src="lin1er-dark.svg" alt="Lin1er, backend and Web3 developer"/>
 </picture>
 
 I build backends and smart contracts, mostly for hackathon projects that end up live. IT student at Universitas Gadjah Mada and staff at [UGM Blockchain Club](https://linktr.ee/ugmbcc).
