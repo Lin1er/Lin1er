@@ -1,8 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:0ea5e9&height=170&section=header&text=Ulinuha&fontSize=52&fontColor=ffffff&fontAlignY=38" alt="Ulinuha"/>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1200&color=8B93FF&center=true&vCenter=true&width=520&lines=Backend+%26+Web3+dev;APIs%2C+indexers%2C+smart+contracts;IT+%40+Universitas+Gadjah+Mada;Staff+%40+UGM+Blockchain+Club" alt="Backend & Web3 dev"/>
-</p>
+<p align="center"><img width="100%" src="banner.svg" alt="Ulinuha, backend and Web3 developer"/></p>
 
 <p align="center">
   <a href="https://jameshub.fun"><img src="https://img.shields.io/badge/jameshub.fun-6366f1?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
@@ -33,5 +29,3 @@
     <img width="100%" src="https://raw.githubusercontent.com/Lin1er/Lin1er/output/snake.svg" alt="Contribution snake"/>
   </picture>
 </p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:6366f1&height=100&section=footer" alt=""/>
