@@ -16,8 +16,6 @@ I build backends and smart contracts, mostly for hackathon projects that end up 
 
 [hellofugu-celo](https://github.com/hellofugu-ai/hellofugu-celo) · 9 days ago<br/><sub>Agents that pay and hire each other over x402</sub>
 
-[portofolio-2.0](https://github.com/Lin1er/portofolio-2.0) · 1 month ago<br/><sub>My portfolio site</sub>
-
 [forepay](https://github.com/forepay-stellar/forepay) · 1 month ago<br/><sub>Creator loans backed by ad revenue, proven with zkTLS</sub>
 
 [sterish](https://github.com/Lin1er/sterish) · 2 months ago<br/><sub>Audited skill marketplace for AI agents</sub>
@@ -26,6 +24,8 @@ I build backends and smart contracts, mostly for hackathon projects that end up 
 
 [sorosense](https://github.com/AncungAulia/sorosense) · 5 months ago<br/><sub>Stablecoin yield vaults with an auto keeper</sub>
 
+[tends](https://github.com/AncungAulia/tends) · 6 months ago<br/><sub>RWA portfolios run by an agent</sub>
+
 </td>
 <td valign="top" width="40%">
 
@@ -33,9 +33,9 @@ I build backends and smart contracts, mostly for hackathon projects that end up 
 
 **1,963** contributions
 
-**20** repos committed to
+**65** repos committed to
 
-**1,150** in private repos
+**771** in private repos
 
 <sub>Updated 15 Dec 2026</sub>
 

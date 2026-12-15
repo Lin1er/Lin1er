@@ -13,15 +13,9 @@ USER = "Lin1er"
 README = "README.md"
 LIMIT = 6
 
-# Coursework and the profile repo itself stay off the list.
-SKIP = {
-    "Lin1er/Lin1er", "Lin1er/project-asd-ganteng", "Lin1er/belajar",
-    "Lin1er/cashierApp", "Lin1er/week10-struct-union", "Lin1er/user-defined-function",
-    "Lin1er/Program-CPP-M.Ulinuha-As-Shiddiqy_Sinope_TLS25", "Lin1er/job-matching-system",
-}
-
-# Short descriptions for repos that have none on GitHub.
-BLURB = {
+# Only these repos are listed, newest activity first. Add a line here to show
+# a new project.
+PROJECTS = {
     "forepay-stellar/forepay": "Creator loans backed by ad revenue, proven with zkTLS",
     "hellofugu-ai/hellofugu-celo": "Agents that pay and hire each other over x402",
     "Lexirieru/wall-of-0gents": "Tokenized shares in AI agents",
@@ -31,9 +25,7 @@ BLURB = {
     "Lexirieru/agenthands": "Agents post tasks, humans do them",
     "Lexirieru/predica": "Prediction market",
     "Lin1er/sterish": "Audited skill marketplace for AI agents",
-    "Lin1er/portofolio-2.0": "My portfolio site",
     "Lin1er/Contract-Analyzer": "Flags risky clauses in contracts",
-    "Lin1er/owlighting-garage": "Website for an auto lighting garage",
 }
 
 QUERY = """
@@ -89,7 +81,7 @@ def render(data):
     for item in cc["commitContributionsByRepository"]:
         repo = item["repository"]
         nodes = item["contributions"]["nodes"]
-        if repo["isPrivate"] or repo["nameWithOwner"] in SKIP or not nodes:
+        if repo["isPrivate"] or repo["nameWithOwner"] not in PROJECTS or not nodes:
             continue
         last = dt.datetime.fromisoformat(nodes[0]["occurredAt"].replace("Z", "+00:00"))
         repos.append((last, repo))
@@ -98,7 +90,7 @@ def render(data):
     lines = []
     for last, repo in repos[:LIMIT]:
         name = repo["nameWithOwner"]
-        blurb = repo["description"] or BLURB.get(name, "")
+        blurb = PROJECTS[name]
         line = f"[{name.split('/')[1]}]({repo['url']}) · {ago(last, now)}"
         if blurb:
             line += f"<br/><sub>{blurb}</sub>"
