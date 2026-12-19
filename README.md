@@ -14,7 +14,7 @@ I build backends and smart contracts, mostly for hackathon projects that end up 
 
 ### Recently worked on
 
-[hellofugu-celo](https://github.com/hellofugu-ai/hellofugu-celo) · 13 days ago<br/><sub>Agents that pay and hire each other over x402</sub>
+[hellofugu-celo](https://github.com/hellofugu-ai/hellofugu-celo) · 14 days ago<br/><sub>Agents that pay and hire each other over x402</sub>
 
 [forepay](https://github.com/forepay-stellar/forepay) · 1 month ago<br/><sub>Creator loans backed by ad revenue, proven with zkTLS</sub>
 
@@ -31,11 +31,11 @@ I build backends and smart contracts, mostly for hackathon projects that end up 
 
 ### Past year
 
-**1,969** contributions
+**1,992** contributions
 
 **20** repos committed to
 
-**1,150** in private repos
+**1,173** in private repos
 
 <sub>Updated 19 Dec 2026</sub>
 
