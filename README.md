@@ -14,13 +14,13 @@ I build backends and smart contracts, mostly for hackathon projects that end up 
 
 ### Recently worked on
 
-[hellofugu-celo](https://github.com/hellofugu-ai/hellofugu-celo) · 18 days ago<br/><sub>Agents that pay and hire each other over x402</sub>
+[hellofugu-celo](https://github.com/hellofugu-ai/hellofugu-celo) · 19 days ago<br/><sub>Agents that pay and hire each other over x402</sub>
 
 [forepay](https://github.com/forepay-stellar/forepay) · 1 month ago<br/><sub>Creator loans backed by ad revenue, proven with zkTLS</sub>
 
 [sterish](https://github.com/Lin1er/sterish) · 2 months ago<br/><sub>Audited skill marketplace for AI agents</sub>
 
-[sterun](https://github.com/AncungAulia/sterun) · 2 months ago<br/><sub>Race records as non-transferable tokens</sub>
+[sterun](https://github.com/AncungAulia/sterun) · 3 months ago<br/><sub>Race records as non-transferable tokens</sub>
 
 [sorosense](https://github.com/AncungAulia/sorosense) · 5 months ago<br/><sub>Stablecoin yield vaults with an auto keeper</sub>
 
