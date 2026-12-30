@@ -14,9 +14,9 @@ I build backends and smart contracts, mostly for hackathon projects that end up 
 
 ### Recently worked on
 
-[hellofugu-celo](https://github.com/hellofugu-ai/hellofugu-celo) · 24 days ago<br/><sub>Agents that pay and hire each other over x402</sub>
+[hellofugu-celo](https://github.com/hellofugu-ai/hellofugu-celo) · 25 days ago<br/><sub>Agents that pay and hire each other over x402</sub>
 
-[forepay](https://github.com/forepay-stellar/forepay) · 1 month ago<br/><sub>Creator loans backed by ad revenue, proven with zkTLS</sub>
+[forepay](https://github.com/forepay-stellar/forepay) · 2 months ago<br/><sub>Creator loans backed by ad revenue, proven with zkTLS</sub>
 
 [sterish](https://github.com/Lin1er/sterish) · 3 months ago<br/><sub>Audited skill marketplace for AI agents</sub>
 
